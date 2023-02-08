@@ -1,5 +1,3 @@
-# Unity-Exportable-Classes wiki
-
 ##  UI制御関連
 作成中...
 
